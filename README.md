@@ -144,5 +144,3 @@ GitHub: [@RiddhiDarji07](https://github.com/RiddhiDarji07)
 This project is developed for educational and learning purposes.
 
 ---
-
-⭐ If you find this project interesting, consider giving it a star on GitHub!
